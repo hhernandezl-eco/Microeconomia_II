@@ -1,0 +1,21 @@
+# Material del examen final: no se publica
+semana15_emparejamiento/01_asignar_temas_examen.py
+datos/preferencias_grupos*.csv
+datos/asignacion_temas*.csv
+
+# Datos de las actividades en clase: no se publican
+datos/experimento_subastas*.csv
+datos/vcg_salon.csv
+
+# Descargas que cada estudiante genera al correr los scripts
+datos/secop_subasta_inversa.csv
+
+# Python y editores
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.positron/
+.vscode/
+
+# Figura del experimento en clase (sale de datos que no se publican)
+figuras/s14_experimento_aula.png
